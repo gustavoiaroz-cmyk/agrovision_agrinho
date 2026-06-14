@@ -8,20 +8,26 @@
    MODO ESCURO
 ------------------------------ */
 
-const darkModeBtn = document.getElementById("darkModeBtn");
+const darkModeBtn =
+    document.getElementById("darkModeBtn");
 
 darkModeBtn.addEventListener("click", () => {
 
-    document.body.classList.toggle("dark-mode");
+    document.body.classList.toggle("dark");
 
-    if(document.body.classList.contains("dark-mode")){
-        darkModeBtn.textContent = "☀️ Modo Claro";
-    }else{
-        darkModeBtn.textContent = "🌙 Modo Escuro";
+    if (document.body.classList.contains("dark")) {
+
+        darkModeBtn.textContent =
+            "☀️ Modo Claro";
+
+    } else {
+
+        darkModeBtn.textContent =
+            "🌙 Modo Escuro";
+
     }
 
 });
-
 
 /* -----------------------------
    CALCULADORA DE ÁGUA
